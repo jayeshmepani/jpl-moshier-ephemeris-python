@@ -1,13 +1,13 @@
 # JPL Moshier Ephemeris Python Version Tracking
 
-**Last verified**: October 17, 2026 (package metadata and all bundled native runtimes aligned to JME 2.0.0; native commit `ab153fd7a58705cd1732bb226cb5fb2655f5c290`)
+**Last verified**: October 17, 2026 (bundled native runtimes from JME 2.0.0, native commit `ab153fd7a58705cd1732bb226cb5fb2655f5c290`). The package version is 2.0.1. Those bundled runtimes still report `2.0.0` until the 2.0.1 build replaces them.
 
 ## Current Package State
 
 | Attribute | Value |
 | --- | --- |
 | Python package | `jmeph-ffi` |
-| Package version | `2.0.0` |
+| Package version | `2.0.1` |
 | Python requirement | `>=3.10` |
 | Binding model | Pure Python `ctypes` runtime FFI |
 | Native API target | `225` public `jme_*` functions |
