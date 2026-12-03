@@ -4,6 +4,8 @@
 
 `JME_VERSION` is `2.0.1`. On 2027-06-30 UTC, `jme_time_scale_convert` keeps TAI−UTC = 37 s, so TT = UTC + 69.184 s. 2027-07-01 UTC and later still return `JME_ERR`.
 
+The bundled runtimes are rebuilt from native commit `c8dc5e81675bb8d128501c50aa77a3f48012e901`. `jme_version()` returns `2.0.1`.
+
 ## 2.0.0 — unreleased
 
 Align Python constants with JME 2.0.0. Extended-body identifiers now use JME's reserved negative range, so applications that stored their previous numeric values must migrate to the named constants. Function signatures and the 225-function, 478-constant API surface are unchanged.

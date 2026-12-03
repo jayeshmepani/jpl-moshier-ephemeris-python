@@ -1,6 +1,6 @@
 # JPL Moshier Ephemeris Python Version Tracking
 
-**Last verified**: October 17, 2026 (bundled native runtimes from JME 2.0.0, native commit `ab153fd7a58705cd1732bb226cb5fb2655f5c290`). The package version is 2.0.1. Those bundled runtimes still report `2.0.0` until the 2.0.1 build replaces them.
+**Last verified**: December 3, 2026 (package 2.0.1; bundled native runtimes from native commit `c8dc5e81675bb8d128501c50aa77a3f48012e901`; `jme_version()` returns `2.0.1`)
 
 ## Current Package State
 
@@ -13,7 +13,7 @@
 | Native API target | `225` public `jme_*` functions |
 | Native constant target | `478` public `JME_*` constants, plus 2 header include guards |
 | Native source tree | `jpl-ephemeris` |
-| Native source commit | `ab153fd7a58705cd1732bb226cb5fb2655f5c290` |
+| Native source commit | `c8dc5e81675bb8d128501c50aa77a3f48012e901` |
 | Runtime binary source | `jpl-moshier-ephemeris-php` prebuilt libs |
 | License | `MIT AND CeCILL-B` (project code MIT; bundled CALCEPH CeCILL-B; see `THIRD_PARTY_NOTICES.md`) |
 | Binding contract | Lossless raw I/O; native argument order, types, buffers, and return values preserved |
