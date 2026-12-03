@@ -23,9 +23,9 @@ Python setup and the shared function list are in the native library's single ref
 - No CPython extension module; pure Python loader plus bundled native libraries
 - Argument order, pointer ownership, output buffers, and return values are kept as-is from the native C API
 
-## JME 2.0.1
+## JME 2.0.2
 
-`JME_VERSION` is `2.0.1`.
+`JME_VERSION` is `2.0.2`.
 
 ## JME 2.0.0 upgrade note
 
