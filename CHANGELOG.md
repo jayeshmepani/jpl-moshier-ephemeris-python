@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.1 — unreleased
+## 2.0.1
 
 `JME_VERSION` is `2.0.1`. On 2027-06-30 UTC, `jme_time_scale_convert` keeps TAI−UTC = 37 s, so TT = UTC + 69.184 s. 2027-07-01 UTC and later still return `JME_ERR`.
 
