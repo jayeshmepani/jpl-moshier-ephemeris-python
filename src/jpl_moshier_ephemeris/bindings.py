@@ -190,6 +190,20 @@ _SIGNATURES = {
         c_int,
         [c_double, c_double, c_double, POINTER(c_double), POINTER(c_double), c_char_p],
     ),
+    "jme_houses_gauquelin_ex2": (
+        c_int,
+        [
+            c_double,
+            c_int,
+            c_double,
+            c_double,
+            POINTER(c_double),
+            POINTER(c_double),
+            POINTER(c_double),
+            POINTER(c_double),
+            c_char_p,
+        ],
+    ),
     "jme_jd_add_seconds": (c_double, [c_double, c_double]),
     "jme_jd_difference_seconds": (c_double, [c_double, c_double]),
     "jme_jd_to_utc": (

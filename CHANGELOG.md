@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0
+
+`JME_VERSION` is `2.1.0`. The public surface is 226 functions and 485 constants. New house systems are Pullen sinusoidal delta, Pullen sinusoidal ratio, Sripati, Carter, and Makransky Sunshine. New sidereal modes are the ecliptic of epoch and the solar-system plane. `jme_houses_gauquelin_ex2` returns the 36 sector speeds. House calls honor `JME_CALC_RADIANS`.
+
+The bundled runtimes are rebuilt from native commit `725c845c00f4f2540c28d47ab52b7dce7966f933`. `jme_version()` returns `2.1.0`.
+
 ## 2.0.2
 
 `JME_VERSION` is `2.0.2`. On 2027-06-30 UTC, `jme_time_scale_convert` round-trips through 23:59:59. TAI−UTC stays 37 s, so TT = UTC + 69.184 s. 2027-07-01 UTC and later still return `JME_ERR`.

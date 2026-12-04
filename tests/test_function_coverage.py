@@ -4,7 +4,7 @@ from jpl_moshier_ephemeris.bindings import _SIGNATURES
 
 
 @pytest.mark.parametrize("name", sorted(signature_names()))
-def test_all_225_c_functions_are_loaded(name: str) -> None:
+def test_all_226_c_functions_are_loaded(name: str) -> None:
     jme = JmeEph()
     fn = getattr(jme.lib, name)
 
@@ -14,5 +14,5 @@ def test_all_225_c_functions_are_loaded(name: str) -> None:
     assert fn.restype == _SIGNATURES[name][0]
 
 
-def test_exactly_225_signatures_are_configured() -> None:
-    assert len(list(signature_names())) == 225
+def test_exactly_226_signatures_are_configured() -> None:
+    assert len(list(signature_names())) == 226

@@ -1,17 +1,17 @@
 # JPL Moshier Ephemeris Python Version Tracking
 
-**Last verified**: December 3, 2026 (package 2.0.2; bundled native runtimes from native commit `0072424f13bad50e5ede1627561326f992410def`; `jme_version()` returns `2.0.2`)
+**Last verified**: December 4, 2026 (package 2.1.0; bundled native runtimes from native commit `725c845c00f4f2540c28d47ab52b7dce7966f933`; `jme_version()` returns `2.1.0`)
 
 ## Current Package State
 
 | Attribute | Value |
 | --- | --- |
 | Python package | `jmeph-ffi` |
-| Package version | `2.0.2` |
+| Package version | `2.1.0` |
 | Python requirement | `>=3.10` |
 | Binding model | Pure Python `ctypes` runtime FFI |
-| Native API target | `225` public `jme_*` functions |
-| Native constant target | `478` public `JME_*` constants, plus 2 header include guards |
+| Native API target | `226` public `jme_*` functions |
+| Native constant target | `485` public `JME_*` constants, plus 2 header include guards |
 | Native source tree | `jpl-ephemeris` |
 | Native source commit | `0072424f13bad50e5ede1627561326f992410def` |
 | Runtime binary source | `jpl-moshier-ephemeris-php` prebuilt libs |
@@ -30,8 +30,8 @@
 
 ## Verification Targets
 
-- `225/225` ctypes signatures generated from native headers and API inventory
-- `478` public `JME_*` constants plus the two header include guards, generated from native headers
+- `226/226` ctypes signatures generated from native headers and API inventory
+- `485` public `JME_*` constants plus the two header include guards, generated from native headers
 - runtime loader covers both JME and CALCEPH
 - wheel/source package includes bundled runtime directories
 

@@ -17,15 +17,15 @@ Python setup and the shared function list are in the native library's single ref
 
 - Primary public functions: `jme_*`
 - Primary public constants: `JME_*`
-- Current wrapper target: all `225` public `jme_*` functions tracked by the native API inventory
-- Current constant target: `478` public `JME_*` constants, plus the two header include guards `JME_JME_H` and `JME_EXTENDED_H`
+- Current wrapper target: all `226` public `jme_*` functions tracked by the native API inventory
+- Current constant target: `485` public `JME_*` constants, plus the two header include guards `JME_JME_H` and `JME_EXTENDED_H`
 - Native runtimes bundled in the wheel: `jme` plus `calceph`
 - No CPython extension module; pure Python loader plus bundled native libraries
 - Argument order, pointer ownership, output buffers, and return values are kept as-is from the native C API
 
-## JME 2.0.2
+## JME 2.1.0
 
-`JME_VERSION` is `2.0.2`.
+`JME_VERSION` is `2.1.0`.
 
 ## JME 2.0.0 upgrade note
 
@@ -116,8 +116,8 @@ python -m twine check dist/*
 
 The test suite verifies:
 
-- `225/225` configured ctypes function signatures
-- `478` public `JME_*` constants plus the two header include guards, generated from the native headers
+- `226/226` configured ctypes function signatures
+- `485` public `JME_*` constants plus the two header include guards, generated from the native headers
 - import and runtime loading
 - basic native contract calls such as version, Julian day conversion, calculation, houses, ayanamsa, Delta-T, split-degree, body naming, and refraction
 - optional source-surface audit against the local native `jpl-ephemeris-` tree
